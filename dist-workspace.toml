@@ -14,3 +14,5 @@ targets = ["x86_64-unknown-linux-gnu", "x86_64-pc-windows-msvc"]
 # Whether to consider the binaries in a package for distribution (defaults true)
 dist = false
 precise-builds = true
+# Trigger releases via workflow_dispatch instead of tag pushes
+dispatch-releases = true
